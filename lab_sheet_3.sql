@@ -1,3 +1,4 @@
+-LAB 3: SQL FUNCTIONS
 SELECT ABS(-15.5) AS Absolute_Value;
 
 SELECT ROUND(123.4567, 2) AS Rounded_Value;
