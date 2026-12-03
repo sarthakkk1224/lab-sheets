@@ -1,3 +1,4 @@
+-- LAB 1:DDL
 CREATE DATABASE CollegeDB;
 USE CollegeDB;
 
