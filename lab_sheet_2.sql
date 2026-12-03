@@ -1,3 +1,4 @@
+LABSHEET-2 DML
 CREATE TABLE Student (Student_ID INT PRIMARY KEY, Name VARCHAR(50) NOT NULL, Age INT, Course VARCHAR(50), City VARCHAR(50));
 CREATE TABLE Employee (Emp_ID INT, Emp_Name VARCHAR(50), Department VARCHAR(50), Salary DECIMAL(10,2));
 CREATE TABLE Department (Dept_ID INT, Dept_Name VARCHAR(50), Location VARCHAR(50));
